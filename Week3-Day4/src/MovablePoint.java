@@ -1,0 +1,74 @@
+public class MovablePoint implements Movable{
+
+
+    private int x;
+    private int y;
+    private int xSpeed;
+    private int ySpeed;
+
+
+    public MovablePoint(int x, int y, int xSpeed,int ySpeed){
+        this.x=x;
+        this.y=y;
+        this.xSpeed=xSpeed;
+        this.ySpeed=ySpeed;
+    }
+
+
+    public int getySpeed() {
+        return ySpeed;
+    }
+
+    public void setySpeed(int ySpeed) {
+        this.ySpeed = ySpeed;
+    }
+
+
+    public int getxSpeed() {
+        return xSpeed;
+    }
+
+    public void setxSpeed(int xSpeed) {
+        this.xSpeed = xSpeed;
+    }
+
+    public int getY() {
+        return y;
+    }
+
+    public void setY(int y) {
+        this.y = y;
+    }
+
+    public int getX() {
+        return x;
+    }
+
+    public void setX(int x) {
+        this.x = x;
+    }
+
+    @Override
+    public void moveup() {
+        y+=ySpeed;
+        System.out.println(y);
+    }
+
+    @Override
+    public void moveDown() {
+        y-=ySpeed;
+        System.out.println(y);
+    }
+
+    @Override
+    public void moveLeft() {
+        x-=xSpeed;
+        System.out.println(x);
+    }
+
+    @Override
+    public void moveRight() {
+        x+=xSpeed;
+        System.out.println(x);
+    }
+}
